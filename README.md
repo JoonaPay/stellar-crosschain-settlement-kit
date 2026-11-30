@@ -86,7 +86,7 @@ We'll welcome issues and pull requests once the first route is merged. Until the
 
 ## Security
 
-**Do not report vulnerabilities in public issues.** Email `[security email]` and we'll reply within 48 hours.
+**Do not report vulnerabilities in public issues.** Email `security@joonapay.com` and we'll reply within 48 hours.
 
 ---
 
